@@ -63,7 +63,7 @@ export default function Footer() {
             <div className="space-y-6">
               <div>
                 <p className="text-xs text-white/40 mb-3">Email</p>
-                <a href="mailto:sales@sentrahexct.in" className="text-sm text-white/55 hover:text-white transition-colors">sales@sentrahexct.in</a>
+                <a href="mailto:sales@sentrahex.com" className="text-sm text-white/55 hover:text-white transition-colors">sales@sentrahex.com</a>
               </div>
               <div>
                 <p className="text-xs text-white/40 mb-3">Location</p>

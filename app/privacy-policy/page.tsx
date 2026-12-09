@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     title: "Privacy Policy | SentraHex CyberTech",
     description:
       "How SentraHex CyberTech collects, uses, shares, and protects your personal information.",
-    url: "https://sentrahexct.in/privacy-policy",
+    url: "https://sentrahex.com/privacy-policy",
     type: "website",
   },
   alternates: {
-    canonical: "https://sentrahexct.in/privacy-policy",
+    canonical: "https://sentrahex.com/privacy-policy",
   },
 };
 
@@ -108,7 +108,7 @@ export default function PrivacyPolicyPage() {
             <p>
               Subject to applicable law, you may request access, correction, deletion,
               restriction, or portability of your personal information, and may object to
-              certain processing. To exercise rights, contact us at sales@sentrahexct.in.
+              certain processing. To exercise rights, contact us at sales@sentrahex.com.
             </p>
           </div>
 
@@ -139,7 +139,7 @@ export default function PrivacyPolicyPage() {
           <div>
             <h2 className="text-2xl font-bold text-text-primary mb-3">11. Contact</h2>
             <p>
-              For privacy-related questions, contact us at sales@sentrahexct.in.
+              For privacy-related questions, contact us at sales@sentrahex.com.
             </p>
           </div>
         </div>

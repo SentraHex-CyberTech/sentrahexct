@@ -13,16 +13,16 @@ export const metadata: Metadata = {
     "website development India",
     "information security consulting",
   ],
-  alternates: { canonical: "https://sentrahexct.in" },
+  alternates: { canonical: "https://sentrahex.com" },
   openGraph: {
     title: "SentraHex CyberTech | GRC Consulting in India | ISO 27001 & AI Governance",
     description:
       "Practical governance, compliance and digital solutions for organizations navigating information security and AI.",
-    url: "https://sentrahexct.in",
+    url: "https://sentrahex.com",
     siteName: "SentraHex CyberTech",
     images: [
       {
-        url: "https://sentrahexct.in/og-image.png",
+        url: "https://sentrahex.com/og-image.png",
         width: 1200,
         height: 630,
         type: "image/png",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     title: "SentraHex CyberTech | GRC Consulting in India | ISO 27001 & AI Governance",
     description:
       "Practical governance, compliance and digital solutions for organizations navigating information security and AI.",
-    images: ["https://sentrahexct.in/og-image.png"],
+    images: ["https://sentrahex.com/og-image.png"],
   },
 };
 

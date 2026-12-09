@@ -59,7 +59,7 @@ export default function ContactPage() {
               <div className="space-y-5">
                 <div>
                   <div className="text-xs font-semibold text-text-muted uppercase tracking-wider mb-1.5">Email</div>
-                  <a href="mailto:sales@sentrahexct.in" className="text-sm text-accent hover:underline">sales@sentrahexct.in</a>
+                  <a href="mailto:sales@sentrahex.com" className="text-sm text-accent hover:underline">sales@sentrahex.com</a>
                 </div>
                 <div>
                   <div className="text-xs font-semibold text-text-muted uppercase tracking-wider mb-1.5">Location</div>

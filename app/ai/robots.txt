@@ -19,4 +19,4 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
-Sitemap: https://sentrahexct.in/sitemap.xml
+Sitemap: https://sentrahex.com/sitemap.xml
