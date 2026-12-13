@@ -7,11 +7,11 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Request Service | SentraHex CyberTech",
     description: "Request our professional cybersecurity services.",
-    url: "https://sentrahexct.in/services/request",
+    url: "https://sentrahex.com/services/request",
     type: "website",
   },
   alternates: {
-    canonical: "https://sentrahexct.in/services/request",
+    canonical: "https://sentrahex.com/services/request",
   },
 };
 

@@ -31,4 +31,4 @@ Disallow: /admin/
 Disallow: /api/
 
 Content-Signal: public
-Sitemap: https://sentrahexct.in/sitemap.xml
+Sitemap: https://sentrahex.com/sitemap.xml

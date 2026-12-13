@@ -8,11 +8,11 @@ export const metadata: Metadata = {
     title: "Terms of Service | SentraHex CyberTech",
     description:
       "Terms governing the use of SentraHex CyberTech website and services.",
-    url: "https://sentrahexct.in/terms-of-service",
+    url: "https://sentrahex.com/terms-of-service",
     type: "website",
   },
   alternates: {
-    canonical: "https://sentrahexct.in/terms-of-service",
+    canonical: "https://sentrahex.com/terms-of-service",
   },
 };
 
@@ -152,7 +152,7 @@ export default function TermsOfServicePage() {
           <div>
             <h2 className="text-2xl font-bold text-text-primary mb-3">13. Contact</h2>
             <p>
-              For legal or contractual questions, contact us at sales@sentrahexct.in.
+              For legal or contractual questions, contact us at sales@sentrahex.com.
             </p>
           </div>
         </div>

@@ -11,9 +11,9 @@ SentraHex CyberTech helps organizations in India implement practical governance,
 - Professional website development for businesses and organizations
 
 ## Contact
-- Website: https://sentrahexct.in/
-- Contact: https://sentrahexct.in/contact
-- Email: sales@sentrahexct.in
+- Website: https://sentrahex.com/
+- Contact: https://sentrahex.com/contact
+- Email: sales@sentrahex.com
 `;
 
   return new Response(markdown, {
